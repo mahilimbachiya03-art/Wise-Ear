@@ -1,0 +1,18 @@
+name: test
+on: [push, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rule tests
+        run: node tests/test.js
+      - name: docker compose up works with no extra steps
+        run: |
+          docker compose up -d
+          sleep 5
+          curl -sf http://localhost:8080/ | grep -q "Wise Ear"
+          curl -sf http://localhost:8080/data/rules.json | grep -q otp
+          echo "Docker Compose OK"
+          docker compose down
+          
