@@ -1,0 +1,30 @@
+:root { --blue: #0b2a6f; --red: #b00020; --orange: #b25600; --green: #0b6b2e; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #fff; color: #000;
+  font-family: system-ui, "Noto Sans Gujarati", "Noto Sans Devanagari", Arial, sans-serif; }
+#app { max-width: 640px; margin: 0 auto; padding: 12px 16px 24px; display: flex; flex-direction: column; gap: 14px; min-height: 100vh; }
+h1 { font-size: 28px; margin: 4px 0 0; text-align: center; }
+.hidden { display: none !important; }
+
+.mic { width: 100%; min-height: 42vh; border: 0; border-radius: 28px; background: var(--blue); color: #fff;
+  font-size: 32px; font-weight: 700; cursor: pointer; }
+.mic.listening { background: var(--red); animation: pulse 1.2s infinite; }
+@keyframes pulse { 50% { opacity: .75; } }
+.mic:focus-visible, button:focus-visible, .btn:focus-visible { outline: 4px solid #ffbf00; outline-offset: 3px; }
+
+.message { font-size: 26px; line-height: 1.4; margin: 0; min-height: 3em; }
+
+.badge { font-size: 30px; font-weight: 800; text-align: center; padding: 14px; border-radius: 16px; color: #fff; }
+.badge.high { background: var(--red); }
+.badge.medium { background: var(--orange); }
+.badge.low { background: var(--green); }
+.badge.unclear { background: #333; }
+
+.row { display: flex; gap: 12px; }
+.big { flex: 1; font-size: 28px; font-weight: 700; padding: 18px 8px; border-radius: 16px; border: 3px solid var(--blue);
+  background: #fff; color: var(--blue); cursor: pointer; }
+
+.bar { display: flex; gap: 10px; margin-top: auto; }
+.bar button, .btn { flex: 1; font-size: 22px; font-weight: 700; padding: 16px 6px; border-radius: 14px; border: 3px solid #000;
+  background: #fff; color: #000; text-align: center; text-decoration: none; cursor: pointer; }
+.btn.danger { background: var(--red); border-color: var(--red); color: #fff; font-size: 28px; }
