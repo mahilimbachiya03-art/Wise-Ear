@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wise Ear</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main id="app" aria-live="polite">
+    <h1 id="title">Wise Ear</h1>
+
+    <div id="badge" class="badge hidden" role="status"></div>
+
+    <button id="mic" class="mic" type="button" aria-label="Speak"></button>
+
+    <p id="message" class="message"></p>
+
+    <div id="confirmRow" class="row hidden">
+      <button id="confirmYes" class="big" type="button"></button>
+      <button id="confirmNo" class="big" type="button"></button>
+    </div>
+
+    <div id="tapRow" class="row hidden">
+      <button id="tapOtp" class="big" type="button" data-kind="otp"></button>
+      <button id="tapMoney" class="big" type="button" data-kind="money"></button>
+      <button id="tapLink" class="big" type="button" data-kind="link"></button>
+    </div>
+
+    <div id="questionRow" class="row hidden">
+      <button id="qYes" class="big" type="button"></button>
+      <button id="qNo" class="big" type="button"></button>
+    </div>
+
+    <nav class="bar">
+      <button id="langBtn" type="button"></button>
+      <button id="repeatBtn" type="button"></button>
+      <a id="call1930" class="btn" href="tel:1930"></a>
+    </nav>
+    <a id="call112" class="btn danger hidden" href="tel:112"></a>
+  </main>
+
+  <script src="js/strings.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
