@@ -1,0 +1,33 @@
+{
+  "categories": [
+    { "id": "otp", "level": "high",
+      "keywords": ["otp", "o t p", "one time password", "ઓટીપી", "ઓ ટી પી", "ઓટિપી", "ओटीपी", "ओ टी पी", "वन टाइम पासवर्ड", "પિન", "pin number", "cvv", "पिन", "સીવીવી", "सीवीवी", "password", "પાસવર્ડ", "पासवर्ड"] },
+    { "id": "police", "level": "high",
+      "keywords": ["police", "arrest", "digital arrest", "cbi", "customs", "court", "warrant", "પોલીસ", "અરેસ્ટ", "ધરપકડ", "સીબીઆઈ", "કોર્ટ", "वारंट", "पुलिस", "गिरफ्तार", "गिरफ़्तार", "सीबीआई", "कोर्ट", "कस्टम"] },
+    { "id": "prize", "level": "high",
+      "keywords": ["lottery", "prize", "you have won", "lucky draw", "gift", "ઇનામ", "ઈનામ", "લોટરી", "જીત્યા", "ઇનામ લાગ્યું", "इनाम", "लॉटरी", "जीत", "लकी ड्रॉ", "गिफ्ट"] },
+    { "id": "remote", "level": "high",
+      "keywords": ["anydesk", "teamviewer", "quicksupport", "screen share", "remote app", "એનીડેસ્ક", "ટીમવ્યૂઅર", "સ્ક્રીન શેર", "एनीडेस्क", "टीमव्यूअर", "स्क्रीन शेयर"] },
+    { "id": "kyc", "level": "high",
+      "keywords": ["kyc", "kyc update", "account blocked", "account will be blocked", "sim blocked", "કેવાયસી", "ખાતું બંધ", "એકાઉન્ટ બંધ", "સીમ બંધ", "केवाईसी", "खाता बंद", "अकाउंट बंद", "सिम बंद", "बैंक खाता"] },
+    { "id": "link", "level": "high",
+      "keywords": ["link", "click here", "http", "www", ".com", "apk", "download app", "લિંક", "લીંક", "ક્લિક", "એપ ડાઉનલોડ", "लिंक", "क्लिक", "ऐप डाउनलोड"] },
+    { "id": "money", "level": "high",
+      "keywords": ["send money", "transfer money", "upi", "paytm", "phonepe", "google pay", "gpay", "pay now", "fee", "deposit", "પૈસા મોકલ", "ટ્રાન્સફર", "યુપીઆઈ", "ફી ભર", "પૈસા ભર", "पैसे भेज", "पैसे ट्रांसफर", "ट्रांसफर", "यूपीआई", "फीस", "पैसे जमा"] },
+    { "id": "family", "level": "medium",
+      "keywords": ["i am your son", "i am your grandson", "i am your nephew", "new number", "urgent money", "need money", "બેટા બોલું", "હું તમારો દીકરો", "હું તમારો પૌત્ર", "નવો નંબર", "પૈસા જોઈએ", "તાત્કાલિક પૈસા", "मैं आपका बेटा", "मैं आपका पोता", "नया नंबर", "पैसे चाहिए", "तुरंत पैसे", "जरूरी पैसे"] },
+    { "id": "hurry", "level": "medium",
+      "keywords": ["urgent", "immediately", "right now", "don't tell anyone", "do not tell anyone", "secret", "last chance", "તાત્કાલિક", "તરત", "હમણાં જ", "કોઈને કહેતા નહીં", "કોઈને ન કહો", "गोपनीय", "तुरंत", "अभी", "किसी को मत बताना", "किसी को न बताएं", "आखिरी मौका"] },
+    { "id": "bank", "level": "medium",
+      "keywords": ["bank", "sbi", "hdfc", "icici", "credit card", "debit card", "insurance", "બેંક", "ક્રેડિટ કાર્ડ", "ડેબિટ કાર્ડ", "વીમો", "बैंक", "क्रेडिट कार्ड", "डेबिट कार्ड", "बीमा"] }
+  ],
+  "safe": [
+    "i know this number", "my son called", "my daughter called", "i called them", "i went to the bank",
+    "હું આ નંબર ઓળખું છું", "મેં જાતે ફોન કર્યો", "મારો દીકરો", "मैं यह नंबर जानता हूं", "मैंने खुद फोन किया", "मेरा बेटा"
+  ],
+  "danger": {
+    "kidnap": ["kidnap", "abduct", "ransom", "અપહરણ", "ખંડણી", "अपहरण", "फिरौती"],
+    "harm": ["accident", "hospital", "injured", "arrested your", "in custody", "serious", "અકસ્માત", "હોસ્પિટલ", "ઘાયલ", "કસ્ટડી", "दुर्घटना", "एक्सीडेंट", "अस्पताल", "हॉस्पिटल", "घायल", "हिरासत"],
+    "family": ["son", "daughter", "grandson", "granddaughter", "husband", "wife", "brother", "sister", "your family", "દીકરો", "દીકરા", "દીકરી", "પૌત્ર", "પૌત્રી", "પતિ", "પત્ની", "ભાઈ", "બહેન", "બેટો", "बेटा", "बेटे", "बेटी", "पोता", "पोती", "पति", "पत्नी", "भाई", "बहन", "परिवार"]
+  }
+}
