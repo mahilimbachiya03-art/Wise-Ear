@@ -1,0 +1,10 @@
+# Start with:  docker compose up
+# Then open:   http://localhost:8080   (use Chrome)
+# No build step, no npm install, no API keys.
+services:
+  wise-ear:
+    image: nginx:alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./app:/usr/share/nginx/html:ro
