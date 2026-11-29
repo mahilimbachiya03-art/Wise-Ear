@@ -1,6 +1,6 @@
 # Wise Ear
 
-A voice helper for elders in India who get suspicious phone calls. The person speaks what the caller said (Gujarati, Hindi or English). Wise Ear shows and speaks a clear warning: HIGH RISK, BE CAREFUL or NO WARNING SIGNS, and tells them to hang up and call 1930 (national cybercrime helpline).
+A voice helper for elders in India who get suspicious phone calls. The person speaks what the caller said (Gujarati, Hindi or English). Wise Ear shows and speaks a clear warning: **HIGH RISK**, **BE CAREFUL** or **NO WARNING SIGNS**, and tells them to hang up and call **1930** (national cybercrime helpline).
 
 Built for the Scaler x Wispr "India Runs on Voice" hackathon, track "Everyday access". Solo project.
 
@@ -68,6 +68,7 @@ Covers 11 scenarios: OTP request, fake police threat, prize message, suspicious 
 - Rule-based, not a trained model. It will miss new scam wording and can raise false alarms.
 - Gujarati and Hindi texts should be checked by native speakers.
 - No audio or text is stored by Wise Ear. (Chrome sends audio to its speech service to recognise it.)
+- Wise Ear does not listen to the caller. Best used after hanging up, or on a second phone. Not tested during an active phone call (the microphone may be busy).
 - Not a replacement for calling 1930 or the bank.
 
 ## Live demo (optional)
