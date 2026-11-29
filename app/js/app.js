@@ -47,6 +47,7 @@
     $('title').textContent = s.title;
     $('mic').textContent = $('mic').classList.contains('listening') ? s.listening : s.tap;
     $('langBtn').textContent = s.language + ': ' + s.langName;
+    $('hint').textContent = s.hint;
     $('repeatBtn').textContent = s.repeat;
     $('call1930').textContent = s.call1930;
     $('call112').textContent = s.call112;
@@ -234,4 +235,4 @@
 
   init();
 })();
-  
+ 
